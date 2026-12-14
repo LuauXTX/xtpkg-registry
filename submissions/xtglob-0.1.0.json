@@ -1,0 +1,18 @@
+{
+  "description": "Compiled, dependency-free path glob matching for LuauXTX",
+  "license": "MIT",
+  "name": "xtglob",
+  "repository": "https://github.com/LuauXTX/xtglob",
+  "versions": {
+    "0.1.0": {
+      "dependencies": {},
+      "entry": "init.luau",
+      "integrity": "ecfa9e2c8114ab50e6f17c0624ec8ce8201b365793863f9456c8d6e32c7be351",
+      "source": {
+        "revision": "f0e04f0e89741b080f58b18a32df8938c4d928f0",
+        "type": "git",
+        "url": "https://github.com/LuauXTX/xtglob"
+      }
+    }
+  }
+}
