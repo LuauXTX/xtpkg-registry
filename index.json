@@ -12,6 +12,10 @@
       "description": "A lightweight extensible testing framework for LuauXTX.",
       "path": "packages/xtest.json"
     },
+    "xtglob": {
+      "description": "Compiled, dependency-free path glob matching for LuauXTX",
+      "path": "packages/xtglob.json"
+    },
     "xtgui": {
       "description": "Retained, reactive desktop UI for LuauXTX's native graphics backend",
       "path": "packages/xtgui.json"
