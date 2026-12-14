@@ -4,6 +4,10 @@
       "description": "dependency-free pretty printing for Luau / LuauXTX.",
       "path": "packages/pretty.json"
     },
+    "xtcli": {
+      "description": "Declarative commands, typed options and automatic help for LuauXTX",
+      "path": "packages/xtcli.json"
+    },
     "xtest": {
       "description": "A lightweight extensible testing framework for LuauXTX.",
       "path": "packages/xtest.json"
