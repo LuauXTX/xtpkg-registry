@@ -1,0 +1,18 @@
+{
+  "description": "Declarative commands, typed options and automatic help for LuauXTX",
+  "license": "MIT",
+  "name": "xtcli",
+  "repository": "https://github.com/LuauXTX/xtcli",
+  "versions": {
+    "0.1.0": {
+      "dependencies": {},
+      "entry": "src/main.luau",
+      "integrity": "79d4c5ad14f11cb1a245e8f42666bf427a228469f0e976d9790f9cfeca48bff3",
+      "source": {
+        "revision": "96947c0c4960f9c869d41648b92c764bbd7f4aaf",
+        "type": "git",
+        "url": "https://github.com/LuauXTX/xtcli"
+      }
+    }
+  }
+}
