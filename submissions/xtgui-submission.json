@@ -1,0 +1,18 @@
+{
+  "description": "Retained, reactive desktop UI for LuauXTX's native graphics backend",
+  "license": "MIT",
+  "name": "xtgui",
+  "repository": "https://github.com/LuauXTX/xtgui",
+  "versions": {
+    "0.1.2": {
+      "dependencies": {},
+      "entry": "src/init.luau",
+      "integrity": "cea5c93f5693bd6751460b3255aa33f736e0161b654bd93c5e20a89cab36a051",
+      "source": {
+        "revision": "b311d17e989947ad46f2a327ca4b5ffcc464b37a",
+        "type": "git",
+        "url": "https://github.com/LuauXTX/xtgui"
+      }
+    }
+  }
+}
