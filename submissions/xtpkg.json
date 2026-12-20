@@ -1,0 +1,18 @@
+{
+  "description": "A lightweight LuauXTX package manager featuring deterministic dependency resolution, SemVer versioning, Git-based registries, verified caching, and reproducible installations.",
+  "license": "MIT",
+  "name": "xtpkg",
+  "repository": "https://github.com/MINTILER-DEV/xtpkg",
+  "versions": {
+    "0.3.0": {
+      "dependencies": {},
+      "entry": "src/main.luau",
+      "integrity": "ea48f09c2fd26e8f09fa9a0009e4ac086c144b9a4ae4e9b26e8af1e031c21650",
+      "source": {
+        "revision": "be1a66f375cef253eeec2b3130bf1d3de1216b1e",
+        "type": "git",
+        "url": "https://github.com/MINTILER-DEV/xtpkg"
+      }
+    }
+  }
+}
