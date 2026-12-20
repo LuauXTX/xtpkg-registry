@@ -1,0 +1,18 @@
+{
+  "description": "Typed native memory, struct layouts and declarative FFI bindings for LuauXTX",
+  "license": "MIT",
+  "name": "ffixit",
+  "repository": "https://github.com/MINTILER-DEV/ffixit",
+  "versions": {
+    "0.1.0": {
+      "dependencies": {},
+      "entry": "src/init.luau",
+      "integrity": "376ec7764b9d5349f42aff0e1d16650b463bdb617e0a419c77d2dce02f9b9854",
+      "source": {
+        "revision": "d28e44f60b911f9856336253946102c37df020b3",
+        "type": "git",
+        "url": "https://github.com/MINTILER-DEV/ffixit"
+      }
+    }
+  }
+}
