@@ -1,5 +1,9 @@
 {
   "packages": {
+    "ffixit": {
+      "description": "Typed native memory, struct layouts and declarative FFI bindings for LuauXTX",
+      "path": "packages/ffixit.json"
+    },
     "pretty": {
       "description": "dependency-free pretty printing for Luau / LuauXTX.",
       "path": "packages/pretty.json"
